@@ -1,0 +1,53 @@
+{
+    "name": "se7enxweb/exponential-platform-multi-kernel-profile-codeigniter",
+    "description": "Versioned CodeIgniter profile for the Exponential Platform Multi-Kernel bundle: supported CodeIgniter 4 releases, in-process and proxy transport, conformance probes and latency budgets, checked weekly against new upstream releases. Keeps CodeIgniter apps inside Exponential Platform verified.",
+    "type": "exponential-mkb-profile",
+    "license": "GPL-2.0-or-later",
+    "homepage": "https://github.com/se7enxweb/exponential-platform-multi-kernel-profile-codeigniter",
+    "support": {
+        "issues": "https://github.com/se7enxweb/exponential-platform-multi-kernel-profile-codeigniter/issues",
+        "source": "https://github.com/se7enxweb/exponential-platform-multi-kernel-profile-codeigniter/tree/1.x",
+        "docs": "https://github.com/se7enxweb/exponential-platform-multi-kernel-profile-codeigniter/blob/1.x/README.md"
+    },
+    "authors": [
+        {
+            "name": "7x",
+            "email": "info@se7enx.com",
+            "homepage": "https://se7enx.com"
+        }
+    ],
+    "keywords": [
+        "cms",
+        "codeigniter",
+        "composer",
+        "conformance",
+        "exponential",
+        "exponential-platform",
+        "multi-kernel",
+        "php",
+        "profile",
+        "symfony"
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "require-dev": {
+        "justinrainbow/json-schema": "^6.0",
+        "symfony/yaml": "^5.4 || ^6.4 || ^7.0 || ^8.0"
+    },
+    "extra": {
+        "exponential-mkb": {
+            "profile": "profile.yaml"
+        },
+        "branch-alias": {
+            "dev-1.x": "1.0.x-dev"
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": false
+    },
+    "scripts": {
+        "test": "php bin/validate-profile"
+    }
+}

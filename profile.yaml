@@ -1,0 +1,28 @@
+# Exponential Platform Multi-Kernel Bridge profile: CodeIgniter 4. Schema: profile.schema.json (schema 1).
+schema: 1
+name: codeigniter
+kernel: codeigniter
+description: CodeIgniter 4
+upstream:
+  package: codeigniter4/framework
+  releases: https://repo.packagist.org/p2/codeigniter4/framework.json
+versions:
+  '4': supported
+  '3': removed
+transport:
+  type: fastcgi
+  script: public/index.php
+  php: '8.1'
+identity: assertion
+companion: app/Filters/VerifyExponentialIdentity.php (in the CodeIgniter bridge)
+cookies: path
+cache_tag_header: auto
+conformance:
+  probes:
+  - name: front page
+    path: /
+    expect:
+      status:
+      - 200
+  missing_path: /__mkb_conformance_missing__
+  p95_ms: 500
